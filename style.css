@@ -28,3 +28,100 @@
 }
 
 /* Palier 1 : écrivez vos règles sous cette ligne, une étape à la fois. */
+
+body {
+  /* Définir la police d'écriture */
+  font-family: "Atkinson", sans-serif;
+  /* Avoir une interligne confortable */
+  line-height: 1.5;
+  /* Couleur de texte basée sur une variable */
+  color: var(--couleur-encre);
+  /* Un fond couleur encume */
+  background-color: var(--couleur-ecume);
+  /* Pas de marges exterieures */
+  margin: 0;
+}
+
+/* Classe étape modifiée */
+.etape {
+  /* Position relative */
+  position: relative;
+  /* Une largeur maximale qui fait que la carte ne s'étire pas */
+  max-width: 36rem;
+  /* Marges exterieures */
+  margin: 1.5rem auto 0;
+  /* Marges interieures */
+  padding: var(--espace-grand) var(--espace-moyen) var(--espace-moyen);
+  /* Background blanc */
+  background-color: #fff;
+  /* Un bord fin autour de la carte */
+  border: 2px solid var(--couleur-bord);
+  /* border lesf est ple dernier donné pour le border donc c'est dernier style pris en compte */
+  border-left: 4px solid var(--couleur-mer);
+  /* Bordures arrondies de 8px */
+  border-radius: 8px;
+}
+
+.etape-annee {
+  /* Position absolue qui ne bouge pas */
+  position: absolute;
+  /* Au dessus de la carte, les valeurs négatives sont acceptées */
+  top: -0.9rem;
+  /* A 16 px du bord gauche */
+  left: var(--espace-moyen);
+  /* Pas de marge : un paragraphe en a une */
+  margin: 0;
+  /* L'espace intérieur de la pastille */
+  padding: 0.125rem 0.75rem;
+  /* Le texte blanc */
+  color: #ffffff;
+  /* Le texte en gras */
+  font-weight: 700;
+  /* Le texte un peu plus petit : 14 px */
+  font-size: 0.875rem;
+  /* Le fond couleur mer */
+  background: var(--couleur-mer);
+  /* Des bords tout ronds */
+  border-radius: 999px;
+}
+
+/* Le titre de la date */
+.etape-titre {
+  /* Pas de marges au titre */
+  margin: 0;
+  /* La taille du guide (1rem = 16px) : 20 px */
+  font-size: 1.25rem;
+}
+
+.etape-theme {
+  /* En inline-block, prend la taille de son texte mais peur agir comme un bloc et être déplacé */
+  display: inline-block;
+  /* Espace intérieur de l'étiquette 0.125rem en haut et en bas et 0.75rem à droite et à gauche */
+  padding: 0.125rem 0.75rem;
+  /* Couleur de fond sable */
+  background-color: var(--couleur-sable);
+  /* Des bords ronds */
+  border-radius: 999px;
+  /* Texte en gras : 700 = Bold */
+  font-weight: 700;
+  /* Texte à une taille de 14px */
+  font-size: 0.875rem;
+}
+
+/* LES LIENS */
+
+/* Le lien vers la salle */
+.etape-lien {
+  /* La couleur mer */
+  color: var(--couleur-mer);
+  /* Le texte en gras */
+  font-weight: 700;
+}
+
+/* Le clavier : un contour épais */
+.etape-lien:focus-visible {
+  /* Le contour : 3 px, couleur du texte */
+  outline: 3px solid var(--couleur-encre);
+  /* L'écart entre le lien et le contour */
+  outline-offset: 2px;
+}
