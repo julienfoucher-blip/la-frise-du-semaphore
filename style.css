@@ -108,6 +108,24 @@ body {
   font-size: 0.875rem;
 }
 
+.etape-theme-2 {
+  /* En inline-block, prend la taille de son texte mais peur agir comme un bloc et être déplacé */
+  display: inline-block;
+  /* Espace intérieur de l'étiquette 0.125rem en haut et en bas et 0.75rem à droite et à gauche */
+  padding: 0.125rem 0.75rem;
+  /* Couleur de fond sable */
+  background-color: var(--couleur-sable);
+  /* Texte en gras : 700 = Bold */
+  font-weight: 700;
+  /* Texte à une taille de 14px */
+  font-size: 0.875rem;
+}
+
+.etape-chiffre {
+  display: flex;
+}
+
+
 /* LES LIENS */
 
 /* Le lien vers la salle */
